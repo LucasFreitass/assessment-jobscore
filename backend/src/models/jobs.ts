@@ -38,6 +38,6 @@ export interface IJobs extends Document {
     created_on: string;
 }
 
-const Jobs = (mongoose.models.Jobs as Model<IJobs>) || mongoose.model<IJobs>("Jobs", JobsSchema);
+const Job = (mongoose.models.Jobs as Model<IJobs>) || mongoose.model<IJobs>("Job", JobsSchema);
 
-export default Jobs;
+export default Job;

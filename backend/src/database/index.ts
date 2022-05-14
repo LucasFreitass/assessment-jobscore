@@ -1,21 +1,21 @@
-import mongoose, { ConnectOptions } from 'mongoose';
+import mongoose from 'mongoose';
+import 'dotenv/config';
 
-const mongoURI = 'mongodb+srv://lucasfreitas-jobscore:<lucas@js>@cluster0.waasa.mongodb.net/myFirstDatabase?retryWrites=true&w=majority';
+const mongoURI = process.env.MONGO_URI;
 
-const options = {
-    useNewUrlParser: true,
-    useUnifiedTopology: true,
-    useCreateIndex: true,
-    useFindAndModify: false
-} as ConnectOptions;
-
-export function connectToMongoDB() {
-    if (mongoURI) {
-       mongoose.connect(mongoURI, options, () => console.log('Connect to MongoDB =)'));
-    } else {
-        console.log('Failed to connect to MongoDB =(')
-    }
-
-}
-
+export const connectToMongoDB = async() => {
+       if(!mongoURI) {
+           throw new Error()
+       }
+       try {
+           await mongoose.connect(mongoURI)
+           console.log("Conected to MongoDB")
+           
+       } catch (error) {
+           console.log(error);    
+       }       
+}  
+       
+       
+   
 

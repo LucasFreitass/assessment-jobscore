@@ -1,9 +1,11 @@
-import Jobs  from '../models/jobs'
+import Job  from '../models/jobs'
+import { JobProps } from '../routes/importJobScore';
 
-export async function addJobs(){
-    const newJobs = await new Jobs({title: "Testing Title", description: "Testing Description",
-apply_url: "Testing Apply URL", department: "Testing Department", location: "Testing Location",
-created_on: "Testing Created On"}).save
-}
-
+export const saveJobs = async (jobsData: JobProps[]) => {
+    const promises = jobsData.map((item) => {
+        const newJob = new Job(item)
+        return newJob.save();
+    });
+    await Promise.all(promises);
+};
 
