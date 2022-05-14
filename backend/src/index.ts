@@ -1,10 +1,19 @@
 import express from 'express';
+import cors from 'cors';
 import { jobscoreApi }  from './jobscoreApi';
+import { connectToMongoDB } from './database';
+import { addJobs } from './controllers/jobsController'
 
 const app = express();
 
 app.use(express.json());
+app.use(cors());
+
 app.listen(3333);
+
+connectToMongoDB();
+
+addJobs();
 
 interface JobProps {
   title: string;
