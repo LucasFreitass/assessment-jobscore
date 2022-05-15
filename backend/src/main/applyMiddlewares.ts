@@ -1,7 +1,7 @@
-import express, { Express } from 'express';
-import cors from 'cors';
+import cors from "cors";
+import express, { Express } from "express";
 
-export const applyMiddlewares =  (app: Express) => {
-    app.use(express.json());
-    app.use(cors());
-}
+export const applyMiddlewares = (app: Express) => {
+  app.use(express.json());
+  app.use(cors());
+};

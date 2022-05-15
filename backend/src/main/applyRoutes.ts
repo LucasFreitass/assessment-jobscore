@@ -8,4 +8,3 @@ export default (app: Express) => {
         route(router)
     })
 }
-// importa todass ass rotar que ta na pasta routes 
