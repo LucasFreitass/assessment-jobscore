@@ -1,18 +1,15 @@
-module.exports = {
-    presets: [
-      [
-        '@babel/preset-env',
-        {
-          targets: {
-            node: 'current'
-          }
-        }
-      ],
-      '@babel/preset-typescript'
-    ],
-    plugins: [
-    ],
-    ignore: [
-      '**/*.spec.ts'
-    ]
-  }
+export const presets = [
+  [
+    '@babel/preset-env',
+    {
+      targets: {
+        node: 'current'
+      }
+    }
+  ],
+  '@babel/preset-typescript'
+];
+export const plugins = [];
+export const ignore = [
+  '**/*.spec.ts'
+];
