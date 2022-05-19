@@ -1,0 +1,95 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+        "title": "API JobScore Documentation",
+        "description": "Thi is an API JobScore",
+        "version": "1.0.0",
+        "contact": {
+            "email": "lucas_rfreitas@outlook.com.br"
+        }
+    },
+    "paths": {
+        "/importJobScore": {
+            "get": {
+                "tags": ["API"],
+                "summary": "Import data for external API",
+                "description": "Import title, description, apply_url, department, location and created_on from JobScore external API",
+                "responses": {
+                    "200": {
+                        "description": "Success",     
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "object",
+                                    "properties": {
+                                        "title": {
+                                            "type": "string"
+                                        },
+                                        "description": {
+                                            "type": "string"
+                                        },
+                                        "apply_url":{
+                                            "type": "string"
+                                        },
+                                        "department": {
+                                            "type": "string"
+                                        } ,
+                                        "location": {
+                                            "type": "string"
+                                        },
+                                        "created_on": {
+                                            "type": "string"
+                                        }
+                                    }
+
+                                 }
+                            }
+                        }
+                    }
+                }
+            }            
+       },
+        "/": {
+            "get": {
+                "tags": ["API"],
+                "summary": "Import data for database",
+                "description": "Import title, description, apply_url, department, location and created_on from database and return a endpoint",
+                "responses": {
+                    "200": {
+                        "description": "Success",     
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "object",
+                                    "properties": {
+                                        "title": {
+                                            "type": "string"
+                                        },
+                                        "description": {
+                                            "type": "string"
+                                        },
+                                        "apply_url":{
+                                            "type": "string"
+                                        },
+                                        "department": {
+                                            "type": "string"
+                                        } ,
+                                        "location": {
+                                            "type": "string"
+                                        },
+                                        "created_on": {
+                                            "type": "string"
+                                        }
+                                    }
+
+                                 }
+                            }
+                        }
+                    }
+                }
+            }       
+        }       
+    }
+}
+
+
