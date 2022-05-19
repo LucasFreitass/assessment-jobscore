@@ -11,7 +11,7 @@ This project has a back-end and front-end  applications for lists all Jobs in a 
 
 After accomplish all the prerequisites, clone the repository in your machine.
 ```bash
- git clone https://github.com/LucasFreitass/assessment-jobscore.git
+$> git clone https://github.com/LucasFreitass/assessment-jobscore.git
 ```
 
 
@@ -22,20 +22,20 @@ After accomplish all the prerequisites, clone the repository in your machine.
 
 - Enter in repositorie
 ```bash
- cd ./backend
+$> cd ./backend
 ```
  - Install dependencies
  ```bash
- yarn install
+$> yarn install
 ```
  - To get the back-end running, execute:
  ```bash
- yarn dev
+$> yarn dev
 ```
 
  - To get the tests running, execute:
  ```bash
- yarn test
+$> yarn test
 ```
 
 
@@ -46,15 +46,15 @@ Routes:
 
 - Enter in repositorie
 ```bash
- cd ./frontend
+$> cd ./frontend
 ```
  - Install dependencies
  ```bash
- yarn install
+$> yarn install
 ```
  - To get the front-end running, execute:
  ```bash
- yarn start
+$> yarn start
 ```
 
 # Built With
