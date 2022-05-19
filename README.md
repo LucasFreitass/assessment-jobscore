@@ -1,12 +1,6 @@
 <h1 align="center"> Project to Assessment - JobScore </h1>
 
-The project intends to develop a complete application, divided between backend and frontend.
-
-In the backend, an API was developed that consumes an External API, saves the data in the database and creates a new endpoint, so that the developed API can be consumed in the frontend.
-
-In the frontend, an application was developed that consumes the backend API and displays the data.
-
-Finally, automated tests were performed on the backend using Jest.
+This project has a back-end and front-end  applications for lists all Jobs in a given JobScore account using the JobScore Feed API.
 
 
 # Prerequisites
@@ -38,6 +32,13 @@ After accomplish all the prerequisites, clone the repository in your machine.
  ```bash
  yarn dev
 ```
+
+ - To get the tests running, execute:
+ ```bash
+ yarn test
+```
+
+
 Routes: 
   localhost:3333/ (Database data ) and localhost:3333/importJobScore ( Data API JobScore)
 
