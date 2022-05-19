@@ -46,6 +46,9 @@ Or execute in production
  ```bash
 $> yarn build
 ```
+```bash
+$> node ./dist/bundle.js
+```
 
  - To get the tests running, execute:
  ```bash
