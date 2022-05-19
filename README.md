@@ -21,8 +21,10 @@ $> git clone https://github.com/LucasFreitass/assessment-jobscore.git
 ```
 # Running the database
 
-create the variable env 
-
+create the MONGO_URI variable in .env following 
+```bash
+MONGO_URI=mongodb+srv://username:password@host/database
+```
 
 # Running the application
 
