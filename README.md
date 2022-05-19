@@ -38,9 +38,7 @@ $> yarn dev
 $> yarn test
 ```
 
-
-Routes: 
-  localhost:3333/ (Database data ) and localhost:3333/importJobScore ( Data API JobScore)
+<h5>Access to documentation at localhost:3333/api-docs</h5>
 
 ### Front-end
 
